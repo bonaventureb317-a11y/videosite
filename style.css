@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0b0b;
+  color: rgb(59, 55, 55);
+}
+
+header {
+  background: #1f1f1f;
+  padding: 15px;
+  text-align: center;
+  font-size: 2em;
+}
+
+.login-container {
+  text-align: center;
+  margin-top: 100px;
+}
+
+input {
+    background-color: rgb(36, 34, 34);
+  padding: 10px;
+  margin: 8px;
+  width: 200px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  padding: 10px 15px;
+  background: #222121;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  margin: 5px;
+}
+
+button:hover {
+  background: #5d445e;
+}
+
+.grid {
+  display: grid;
+  padding: 20px;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.videoCard {
+  position: relative;
+  text-align: center;
+}
+
+.videoCard img {
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.btns {
+  text-align: center;
+}
+.ad{
+text-align:center;
+margin:20px;
+}
+.create-account{
+display:block;
+margin-top:10px;
+color:#00aaff;
+text-decoration:none;
+font-size:14px;
+}
+
+.create-account:hover{
+text-decoration:underline;
+}
+
+
+
+

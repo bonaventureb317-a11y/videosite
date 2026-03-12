@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Upload Movie</title>
+</head>
+
+<body>
+
+<h2>Upload Movie</h2>
+
+<form id="uploadForm">
+
+<input type="text" name="title" placeholder="Movie title"><br><br>
+
+Video File:
+<input type="file" name="video"><br><br>
+
+Thumbnail:
+<input type="file" name="thumbnail"><br><br>
+
+<button type="submit">Upload</button>
+
+</form>
+
+<script>
+
+document.getElementById("uploadForm").addEventListener("submit",async function(e){
+
+e.preventDefault();
+
+const formData = new FormData(this);
+
+await fetch("http://localhost:5000/api/upload",{
+method:"POST",
+body:formData
+});
+
+alert("Movie uploaded");
+
+});
+
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
